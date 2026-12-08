@@ -1,0 +1,14 @@
+{
+  "name": "deepseek-chat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static DeepSeek chat UI with a thin streaming proxy for TokenRouter-compatible APIs.",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
