@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { handleChat, handleModels, health } from './proxy.mjs';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
-const publicDir = path.join(root, 'public');
+const publicDir = path.join(root, 'docs');
 
 // Minimal .env reader so the project needs no dependencies.
 function loadEnv() {
